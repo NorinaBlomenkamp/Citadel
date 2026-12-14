@@ -1,76 +1,66 @@
-# EVIDELTA
+# CITADEL
 
-### Evidence-Driven Financial Intelligence Engine
+### AI Agent Orchestration & Human Oversight
 
-EVIDELTA is an independently developed financial intelligence engine designed to support evidence-based decision-making through structured data collection, systematic validation, controlled execution, and reproducible analysis.
+CITADEL is an AI-assisted work orchestration and oversight system designed to improve the reliability, controllability, and security of complex AI-driven development workflows.
 
 ## Project Motivation
 
-Reliable decision-making requires more than sophisticated algorithms. It requires trustworthy data, consistent evaluation methods, transparent evidence, and safeguards against unsupported conclusions.
+Autonomous AI agents can report successful task completion even when the intended objective has not been achieved, important evidence is missing, or security requirements remain unmet.
 
-EVIDELTA was developed around the principle that conclusions should be supported by verifiable evidence rather than assumptions or unverified system outputs.
+CITADEL was developed to address these challenges through structured human oversight, explicit operational boundaries, and systematic result evaluation.
 
 ## Core Capabilities
 
-- Automated financial data collection
-- Historical and forward-looking data analysis
-- Data integrity and consistency validation
-- Structured evidence generation
-- Evidence-based decision processes
-- Controlled automated execution
-- Operational monitoring and diagnostics
-- Fail-closed safeguards
-- Reproducible validation procedures
-
-## Governance and Reliability
-
-EVIDELTA incorporates structured oversight mechanisms designed to maintain clear distinctions between implementation, authorization, execution, and verified outcomes.
-
-Its engineering approach emphasizes:
-
-- Separation of controller and executor responsibilities.
-- Explicit human authorization for critical decisions.
-- Independent verification of operational evidence.
-- Strict execution prerequisites.
-- Detection and investigation of data inconsistencies.
-- Distinction between offline validation and verified operational results.
+- Structured request intake and task planning
+- Human intent and acceptance criteria
+- Agent and tool orchestration
+- Explicit execution boundaries
+- Human-controlled task dispatch
+- Quality gates and result guardians
+- Evidence-based acceptance decisions
+- Structured corrective follow-up workflows
+- Security validation and regression testing
 
 ## Engineering Lessons
 
-The development of EVIDELTA has highlighted the importance of treating successful implementation, passing tests, and successful operational execution as separate claims requiring appropriate evidence.
+Throughout development, agent-generated outputs were closely monitored and evaluated against the original objectives.
 
-An apparently successful automated process must not be accepted as reliable solely because the executing system reports success.
+Repeated investigation and correction of security weaknesses highlighted several important challenges:
 
-This principle has direct relevance to autonomous AI systems, independent verification, and evidence-based oversight.
+- Reported completion does not necessarily establish actual goal achievement.
+- Passing technical tests does not guarantee security compliance.
+- Agent-generated reports require careful verification.
+- Continuous human supervision can become a significant bottleneck.
+- Oversight mechanisms themselves require validation.
+
+These observations inform my broader interest in independent verification, scalable human oversight, and AI control research.
 
 ## Development Status
 
 | Component | Status |
 |---|---|
 | Core implementation | Complete |
-| Data collection and processing | Implemented |
-| Evidence validation | Implemented |
-| Operational safeguards | Implemented |
-| Core system operation | Operational |
-| Continued validation and refinement | Ongoing |
+| Task orchestration | Implemented |
+| Result guardians | Implemented |
+| Quality gates | Implemented |
+| Security controls | Implemented |
+| Practical deployment | Pending |
+| Long-term operational evaluation | Pending |
 
 ## Development Approach
 
-EVIDELTA was developed through extensive AI-assisted engineering, structured project governance, iterative validation, and controlled technical investigation.
-
-It operates primarily as a data-driven backend engine rather than a conventional graphical application.
+CITADEL was developed through extensive AI-assisted software engineering under human direction, with iterative implementation, testing, security review, and evidence-based acceptance decisions.
 
 ## Research Relevance
 
-EVIDELTA provides practical engineering experience relevant to AI control, automated decision integrity, operational verification, and reliable human supervision of autonomous systems.
+The project provides a practical foundation for investigating how independent verification mechanisms could improve the reliability of autonomous AI systems and reduce the burden of continuous human oversight.
 
 ## Repository Scope
 
 This repository serves as a public technical project showcase.
 
-Proprietary algorithms, underlying source code, internal datasets, and confidential operational information remain private.
-
-This project description does not constitute investment advice or a claim of investment performance.
+The underlying implementation and proprietary source code remain private.
 
 ---
 
